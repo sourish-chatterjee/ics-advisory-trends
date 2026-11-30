@@ -55,6 +55,3 @@ Critical Manufacturing (2,242) and Energy (1,641) lead, followed by Water and Wa
 - `data/` holds the CSV used.
 - `notebooks/` holds the analysis notebook.
 - `images/` holds the charts.
-
-## About
-Built by [YOUR NAME]. Connect on [LinkedIn](YOUR LINKEDIN LINK).
